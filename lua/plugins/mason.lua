@@ -1,5 +1,3 @@
-if true then return {} end -- WARN: REMOVE THIS LINE TO ACTIVATE THIS FILE
-
 -- Customize Mason
 
 ---@type LazySpec
@@ -12,13 +10,35 @@ return {
       -- Make sure to use the names found in `:Mason`
       ensure_installed = {
         -- install language servers
+        "bash-language-server",
+        "css-lsp",
+        "css-variables-language-server",
+        "cssmodules-language-server",
+        "dockerfile-language-server",
+        "emmet-language-server",
+        "eslint-lsp",
+        "html-lsp",
+        "json-lsp",
         "lua-language-server",
+        "markdown-oxide",
+        "nginx-language-server",
+        "stylelint-language-server",
+        "typescript-language-server",
+        "yaml-language-server",
 
-        -- install formatters
-        "stylua",
+        -- install formatters and linters
+        "luafmt",
+        "markdown-toc",
+        "nginx-config-formatter",
+        "prettier",
+        "shellcheck",
+        "vacuum",
+        "yamlfmt",
 
         -- install debuggers
-        "debugpy",
+        "bash-debug-adapter",
+        "firefox-debug-adapter",
+        "js-debug-adapter",
 
         -- install any other package
         "tree-sitter-cli",
